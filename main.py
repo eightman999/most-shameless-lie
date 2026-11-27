@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-LINE = "I definitely read the terms."
+LINE = "Your data stays completely private."
 
 
 def main():
